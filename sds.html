@@ -1,0 +1,146 @@
+<style>
+.price-container {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* CARD */
+.price-card {
+    width: 360px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+}
+
+/* IMAGE */
+.price-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+/* TEXT ON IMAGE */
+.price-title {
+    position: absolute;
+    left: 20px;
+    bottom: 16px;
+    color: #fff;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.price-title span:first-child {
+    font-size: 14px;
+    display: block;
+}
+
+.price-title span:last-child {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* IMAGE WRAPPER */
+.price-image {
+    position: relative;
+}
+
+/* TABLE */
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.price-table th,
+.price-table td {
+    padding: 10px;
+    text-align: center;
+}
+
+.price-table th {
+    font-weight: 700;
+}
+
+.price-table tr:nth-child(even) { 
+    background: #f3f3f3;
+}
+
+/* SIMPLE TEXT CARD */
+.price-empty {
+    padding: 60px 20px;
+    text-align: center;
+    font-size: 16px;
+}
+</style>
+
+<div class="price-container">
+
+    <!-- CARD 1 -->
+    <div class="price-card">
+        <div class="price-image">
+            <img src="https://cdn.tcdulichtphcm.vn/upload/3-2022/images/2022-09-22/1663823085-vmhien-tayninh-day2-2022--15-.jpg" alt="">
+            <div class="price-title">
+                <span>Tuyến xe</span>
+                <span>Tây Ninh</span>
+            </div>
+        </div>
+
+        <table class="price-table">
+            <tr>
+                <th>Loại xe</th>
+                <th>Dưới 30km</th>
+                <th>Trên 30km</th>
+            </tr>
+            <tr>
+                <td>Taxi 4 chỗ</td>
+                <td>15.000đ/km</td>
+                <td>12.000đ/km</td>
+            </tr>
+            <tr>
+                <td>Taxi 7 chỗ</td>
+                <td>17.000đ/km</td>
+                <td>14.000đ/km</td>
+            </tr>
+            <tr>
+                <td>Liên tỉnh</td>
+                <td>Giá không cố định</td>
+                <td>8.000đ - 10.000đ/km</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="price-card">
+        <div class="price-image">
+            <img src="https://cdn1.otosaigon.com/data-resize/attachments/2997/2997001-e65cbf143e54d71b7d9cc792b7de6bbe.jpg?w=750" alt="">
+            <div class="price-title">
+                <span>Tuyến xe</span>
+                <span>Liên tỉnh</span>
+            </div>
+        </div>
+
+        <div class="price-empty">
+            Giá không cố định
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="price-card">
+        <div class="price-image">
+            <img src="https://vietair.com.vn/Media/Images/vietair/Tin-tuc/2023/5/anh-sai-gon-dep-1.jpg" alt="">
+            <div class="price-title">
+                <span>Tuyến xe</span>
+                <span>Sài Gòn</span>
+            </div>
+        </div>
+
+        <div class="price-empty">
+            Giá không cố định
+        </div>
+    </div>
+
+</div>

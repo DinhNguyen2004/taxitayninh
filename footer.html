@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+   footer {
+    position: relative; /* Để nội dung nằm đè lên ảnh */
+    overflow: hidden; /* Giữ cho nội dung không tràn ra ngoài */
+    background-color: #333; /* Màu nền nếu không dùng ảnh */
+}
+.footer-background {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    object-fit: cover; /* Đảm bảo ảnh phủ hết footer */
+    opacity: 0.3; /* Điều chỉnh độ trong suốt */
+    z-index: 1; /* Đặt ảnh phía sau nội dung */
+}
+.footer-content {
+    position: relative;
+    z-index: 2; /* Đặt nội dung phía trên ảnh */
+    display: flex; /* Dùng Flexbox để căn chỉnh các cột */
+    justify-content: space-around;
+    padding: 40px 20px;
+    color: white;
+    /* Thêm gap giữa các cột */
+    gap: 30px;
+}
+
+.footer-section {
+    text-align: center; /* Căn giữa nội dung nếu muốn */
+    /* Hoặc text-align: left; để căn trái */
+}
+.footer-logo {
+    width: 200px; /* Kích thước logo */
+    height: auto;
+    margin-bottom: 15px;
+}
+.footer-section h4 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #555;
+    padding-bottom: 5px;
+}
+.footer-section p, .footer-section li {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.links > ul a {
+    color: white;
+    text-decoration: none;
+}
+
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column; /* Chuyển thành cột trên mobile */
+        align-items: center; /* Căn giữa các cột */
+    }
+    .footer-section {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+}
+</style>
+<body>
+    <div style="height: 100vh;">
+
+    </div>
+<footer>
+    <!-- Background Image/Color -->
+    <img src="https://aozoom.com.vn/storage/uploads/content/images/T5/Nang-cao-tham-my.jpg" alt="Footer Background" class="footer-background"> 
+
+    <div class="footer-content">
+        <div class="footer-section about">
+            <h4>Thông tin liên hệ</h4>
+            <img src="image-removebg-preview (2).png" alt="Logo" class="footer-logo">
+            <p>Điện thoại: 0977.779.865</p>
+            <p>Website: taxitngiare.vn</p>
+        </div>
+        <div class="footer-section links">
+            <h4>Liên kết nhanh</h4>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Sản phẩm</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <div class="social-icons">
+                <!-- Thêm icon Facebook, Zalo, etc. tại đây -->
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .bannerFooter {
+        display: flex;
+        justify-content: center;
+    }
+    .container-item {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .container-item > div {
+        display: flex;
+        flex-direction: column;
+        margin-left: 20px;
+        text-align: left;
+    }
+
+    .container-item span:nth-child(1) {
+        font-size: 30px;
+        font-weight: bold;
+    }
+
+    .container-item span:nth-child(1) > span {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .container-item span:nth-child(2) {
+        color: #637280;
+    }
+
+    .container-item > img {
+        width: 100%;
+    }
+ 
+    @media (min-width: 640px) {
+    .container-banner {
+        width: 70%;
+        height: 70%;
+        display: grid;                 /* sm:grid */
+        justify-content: center;
+        align-items: center;
+        grid-template-columns: repeat(2, 1fr); /* sm:grid-cols-2 */
+        gap: 4rem;                     /* sm:gap-16 */
+    }
+    }
+    @media (max-width: 640px) {
+  .imgBanner {
+    display: none    ;       /* sm:gap-16 */
+  }
+}
+</style>
+
+<body>
+    <div class="bannerFooter">
+    <section class="container-banner">
+        <div>
+            <div class="container-item">
+                <div>
+                <img src="https://cdn.futabus.vn/futa-busline-cms-dev/Group_662c4422ba/Group_662c4422ba.svg" alt="futabus" width="96" height="96">
+                </div>
+
+                <div>
+                    <span>
+                        Hơn 40 triệu
+                        <span>Lượt khách</span>
+                    </span>
+                    <span>Phương Trang phục vụ hơn 40 triệu lượt khách bình quân 1 năm trên toàn quốc</span>
+                </div>
+            </div>
+
+                <div class="container-item">
+                <div>
+                <img src="https://cdn.futabus.vn/futa-busline-cms-dev/Group_662c4422ba/Group_662c4422ba.svg" alt="futabus" width="96" height="96">
+</div>
+                <div>
+                    <span>
+                        Hơn 40 triệu
+                        <span>Lượt khách</span>
+                    </span>
+                    <span>Phương Trang phục vụ hơn 40 triệu lượt khách bình quân 1 năm trên toàn quốc</span>
+                </div>
+            </div>
+
+                <div class="container-item">
+                    <div>
+                <img src="https://cdn.futabus.vn/futa-busline-cms-dev/Group_662c4422ba/Group_662c4422ba.svg" alt="futabus" width="96" height="96">
+</div>
+                <div>
+                    <span>
+                        Hơn 40 triệu
+                        <span>Lượt khách</span>
+                    </span>
+                    <span>Phương Trang phục vụ hơn 40 triệu lượt khách bình quân 1 năm trên toàn quốc</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- img -->
+        <div class="imgBanner">
+            <img src="https://cdn.futabus.vn/futa-busline-cms-dev/image_f922bef1bb/image_f922bef1bb.svg" alt="sd" height="100%" width="100%">
+        </div>
+    </section>
+    </div>
+</body>
+</html>

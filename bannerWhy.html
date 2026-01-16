@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    .banner-why {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 40px;
+        gap: 100px; 
+    }
+
+
+    .content-banner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 24px;
+    }
+
+    .content-banner>div>img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .content-banner>div:nth-child(2) {
+        display: flex;
+        flex-direction: column;
+        margin-left: 16px;
+        max-width: 400px;
+    }
+
+    .head-content {
+        font-size: 30px;
+        font-weight: bold;
+    }
+
+    .sub-head {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .sc-sub-head {
+        color: #637280
+    }
+
+      @media (max-width: 640px) {
+  .right-banner {
+    display: none    ;       /* sm:gap-16 */
+    }
+    .head-content {
+        font-size: 24px;
+    }
+
+    .sc-sub-head {
+        font-size: 14px;
+    }
+  }
+</style>
+
+<body>
+    <!-- div main Banner -->
+    <section class="banner-why">
+        <!-- div block text -->
+        <div class="left-banner">
+            <div class="content-banner">
+                <!-- div ảnh -->
+                <div>
+                    <img src="https://cdn.futabus.vn/futa-busline-cms-dev/Group_662c4422ba/Group_662c4422ba.svg"
+                        alt="sd" width="96" height="96">
+                </div>
+                <!-- div text -->
+                <div>
+                    <span class="head-content">Hơn 150 người
+                        <span class="sub-head">Hành khách</span>
+                    </span>
+
+                    <span class="sc-sub-head">Minh đức phục vụ hơn 150 khách hàng bình quân 1 tuần di chuyển nhiều tuyến đường.</span>
+                </div>
+            </div>
+
+            <!-- Elemnt 2 -->
+            <div class="content-banner">
+                <!-- div ảnh -->
+                <div>
+                    <img src="https://cdn.futabus.vn/futa-busline-cms-dev/Group_662c4422ba/Group_662c4422ba.svg"
+                        alt="sd" width="96" height="96">
+                </div>
+                <!-- div text -->
+                <div>
+                    <span class="head-content">Thao tác 
+                        <span class="sub-head">Tổng đài</span>
+                    </span>
+                    <span class="sc-sub-head">Minh Đức đặt xe nhanh chóng không qua trung gian, không yêu cầu thanh toán trước
+                    </span>
+                </div>
+            </div>
+
+            <!-- Elemnt 3 -->
+            <div class="content-banner">
+                <!-- div ảnh -->
+                <div>
+                    <img src="https://cdn.futabus.vn/futa-busline-cms-dev/Group_662c4422ba/Group_662c4422ba.svg"
+                        alt="sd" width="96" height="96">
+                </div>
+                <!-- div text -->
+                <div>
+                    <span class="head-content">Hoạt động 24/7
+                        <span class="sub-head">Thời gian</span>
+                    </span>
+
+                    <span class="sc-sub-head">Minh Đức hoạt động xuyên suốt hằng ngày hằng giờ để có thể phục vụ quý khách.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- div main img -->
+        <div class="right-banner">
+            <img src="https://cdn.futabus.vn/futa-busline-cms-dev/image_f922bef1bb/image_f922bef1bb.svg" alt="sd"
+                width="100%" height="100%">
+        </div>
+    </section>
+
+
+</body>
+
+</html>
